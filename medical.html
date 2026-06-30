@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Life Medical Center 
+    </title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+    }
+    header {
+        background-color: #4CAF50;
+        color: white;
+        padding: 1rem;
+        text-align: center;}
+        .container {
+        width: 80%;
+        margin: 20px;
+        padding: 20px;  
+    }   
+    label {
+        margin: 8px;
+        font-weight: bold;
+    }   
+    input {
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0;
+         border: 1px solid #181717;
+    }
+    .text-books {
+        width: 100%;
+        padding: 20px;
+    }
+    .radio-group,
+    .checkbox-group {
+        margin-bottom: 5px;
+    }
+.button {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .submit-button {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        width: 100px;
+        height: 40px;
+    }
+    .reset-button {
+        background-color: #f44336;
+        color: white;
+        width: 100px;
+        height: 40px;
+    }
+    </style>
+
+<body>
+    <img src="data:image/webp;base64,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" alt="Healthy Life Medical Center Logo">
+    <div class="container">
+        <h1>Healthy Life Medical Center</h1>
+        <form action="submit_form.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <br>
+            <label for="gender">Gender</label>
+            <div class="radio-group">
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+            </div>
+            <label for="medical condition">Medical Condition</label>
+            <div class="checkbox-group">
+                <input type="checkbox" id="diabetes" name="medical_condition[]" value="diabetes">
+                <label for="diabetes">Diabetes</label>
+            <br>
+                <input type="checkbox" id="hypertension" name="medical_condition[]" value="hypertension">
+                <label for="hypertension">Hypertension</label>
+            <br>
+                <input type="checkbox" id="asthma" name="medical_condition[]" value="asthma">
+                <label for="asthma">Asthma</label>
+                <input type="checkbox" id="allergies" name="medical_condition[]" value="allergies">
+                <label for="allergies">Allergies</label>
+                <input type="checkbox" id="none" name="none" value="none">
+                <label for="none">None</label>
+            </div>
+            <br>
+            <br>
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+                <option value="">Select a department</option>
+                <option value="cardiology">general medicine</option>
+                <option value="neurology">pediatrics</option>
+                <option value="orthopedics">dentistry</option>
+                <option value="dermatology">laboratory</option>
+            </select>
+            <input type="submit" value="Submit" class="button">
+            <input type="reset" value="Reset" class="button">
+        </form>
+    </div>
+</body>
+</html>
